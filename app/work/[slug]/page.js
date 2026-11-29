@@ -1,40 +1,145 @@
+
 import { notFound } from "next/navigation";
 import { projects } from "../../../data";
 
-export function generateStaticParams() {
-  return projects.map((p) => ({ slug: p.slug }));
-}
-
-export async function generateMetadata({ params }) {
+export default async function ProjectPage({ params }) {
   const { slug } = await params;
-  const p = projects.find((x) => x.slug === slug);
-  return { title: p ? `${p.title} — Saimon Sakib Shoishob` : "Not found" };
-}
 
-export default async function Project({ params }) {
-  const { slug } = await params;
-  const p = projects.find((x) => x.slug === slug);
-  if (!p) notFound();
+  const project = projects.find((item) => item.slug === slug);
+
+  if (!project) {
+    notFound();
+  }
 
   return (
-    <main id="main" style={{maxWidth:860,margin:"0 auto",padding:"2rem 1.25rem 6rem"}}>
-      <p><a href="/#projects">Back to projects</a></p>
-      <h1 className="case-title">{p.title}</h1>
-      <p className="meta">{p.type}, {p.year}. Tools: {p.tools.join(", ")}</p>
+    <>
+      <header className="top">
+        <a href="/" className="brand">
+          SAIMON
+        </a>
 
-      {p.embed ? (
-        <iframe className="embed" src={p.embed} title={p.title} loading="lazy" allowFullScreen />
-      ) : p.image ? (
-        <img className="shot" src={p.image} alt={`Screenshot of ${p.title}`} />
-      ) : null}
+        <nav>
+          <a href="/#projects">All Projects</a>
+          <a href="/#about">About</a>
+          <a href="/#contact">Contact</a>
+        </nav>
+      </header>
 
-      <section><h2>The question</h2><p className="lead">{p.problem}</p></section>
-      <section><h2>What I did</h2><p className="lead">{p.approach}</p></section>
-      <section>
-        <h2>What I found</h2>
-        {p.code && <p><a href={p.code}>View code</a></p>}
-        <ul className="findings">{p.findings.map((f, i) => <li key={i}>{f}</li>)}</ul>
-      </section>
-    </main>
+      <main id="main">
+        <section className="section-block">
+          <a className="btn outline" href="/#projects">
+            ← Back to Projects
+          </a>
+
+          <div className="section-heading">
+            <p className="section-kicker">
+              {project.type} · {project.year}
+            </p>
+
+            <h1>{project.title}</h1>
+
+            <p className="section-description">
+              {project.summary}
+            </p>
+          </div>
+
+          {project.image && (
+            <div className="project-visual">
+              <img
+                className="shot"
+                src={project.image}
+                alt={`Preview of ${project.title}`}
+              />
+            </div>
+          )}
+
+          <div className="project-content">
+            <div className="subsection-heading">
+              <p className="section-kicker">PROJECT OVERVIEW</p>
+              <h2>The Problem</h2>
+            </div>
+
+            <p>{project.problem}</p>
+
+            <div className="subsection-heading">
+              <p className="section-kicker">MY APPROACH</p>
+              <h2>How I Built It</h2>
+            </div>
+
+            <p>{project.approach}</p>
+
+            <div className="subsection-heading">
+              <p className="section-kicker">KEY TAKEAWAYS</p>
+              <h2>Findings</h2>
+            </div>
+
+            <ul className="stats">
+              {project.findings.map((finding, index) => (
+                <li key={index}>{finding}</li>
+              ))}
+            </ul>
+
+            <div className="subsection-heading">
+              <p className="section-kicker">PROJECT DETAILS</p>
+              <h2>Tools & Technologies</h2>
+            </div>
+
+            <div className="chips">
+              {project.tools.map((tool) => (
+                <span key={tool}>{tool}</span>
+              ))}
+            </div>
+
+            <div className="subsection-heading">
+              <p className="section-kicker">PROJECT HIGHLIGHTS</p>
+              <h2>At a Glance</h2>
+            </div>
+
+            <ul className="stats">
+              {project.stats.map((stat, index) => (
+                <li key={index}>{stat}</li>
+              ))}
+            </ul>
+
+            {project.embed && (
+              <div className="subsection-heading">
+                <p className="section-kicker">LIVE PROJECT</p>
+                <h2>Explore the Dashboard</h2>
+
+                <iframe
+                  src={project.embed}
+                  title={`${project.title} dashboard`}
+                  width="100%"
+                  height="600"
+                  style={{ border: 0, borderRadius: "12px" }}
+                  allowFullScreen
+                />
+              </div>
+            )}
+
+            <div className="cta">
+              {project.code && (
+                <a
+                  className="btn solid"
+                  href={project.code}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View Source Code
+                </a>
+              )}
+
+              <a className="btn outline" href="/#projects">
+                Back to Portfolio
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>© 2026 Saimon Sakib. All rights reserved.</p>
+      </footer>
+    </>
   );
 }
