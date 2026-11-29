@@ -97,7 +97,7 @@ export default function Home() {
           <div className="grid2">
             {certificates.map((c, i) => (
               <article key={i} className="card">
-                {c.image && <img className="shot" src={c.image} alt={`${c.title} certificate`} />}
+                {c.image && <img className="certificate-thumb" src={c.image} alt={`${c.title} certificate`} />}
                 <h4>{c.title}</h4>
                 <p className="muted">{c.issuer}. Issued {c.issued}</p>
                 {c.href && <a href={c.href}>View credential</a>}
