@@ -99,4 +99,11 @@ export const projects = [
 ];
 
 export const certificates = [
-  { title: "Cloudly Internship Certificate", issuer: "Cloudly Infotech Ltd.", issued: "August 2026", image: "/certificates/certificate - Cloudly 6 months.png", href: "" },
+  {
+    title: "Cloudly Internship Certificate",
+    issuer: "Cloudly Infotech Ltd.",
+    issued: "August 2026",
+    image: "/certificates/certificate - Cloudly 6 months.png",
+    href: "",
+  },
+];
