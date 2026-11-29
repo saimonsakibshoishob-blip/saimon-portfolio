@@ -16,7 +16,7 @@ export const education = [
 ];
 
 export const philosophy = {
-  text: " I start by understanding the business problem and identifying what needs to be achieved. Then, I choose the right tools and approach to analyze information, olve the problem, and deliver practical, data-driven outcomes.  ", // REPLACE
+  text: " I start by understanding the business problem and identifying what needs to be achieved. Then, I choose the right tools and approach to analyze information, solve the problem, and deliver practical, data-driven outcomes.  ", // REPLACE
   quote: "Start with the question, choose the right tool, and let the insights drive the decision.",                                                                    // REPLACE
 };
 
@@ -60,39 +60,43 @@ export const analysis = [
 
 // Featured projects. Each gets its own page at /work/<slug>.
 // image: "/projects/file.png" in /public/projects. embed: public Looker Studio / Power BI / Tableau link.
+
+// Featured projects. Each gets its own page at /work/<slug>.
 export const projects = [
   {
-    slug: "project-one",
-    title: "Social media performance dashboard",
-    type: "Dashboard",
-    year: "20XX",
-    tools: ["Looker Studio", "Google Sheets"],
-    summary: "One sentence on what the dashboard shows and who uses it.",
-    stats: ["Real stat 1", "Real stat 2", "Real stat 3"],
-    problem: "What question or business problem did this answer?",
-    approach: "Where the data came from, how you cleaned it, what you built.",
-    findings: ["A real finding with a real number.", "A second finding.", "What changed or what you recommended."],
-    image: "",
+    slug: "marketing-campaign-analyzer",
+    title: "Marketing Campaign Performance Analyzer",
+    type: "Marketing Analytics Dashboard",
+    year: "2026",
+    tools: ["Python", "Streamlit", "Pandas", "Excel"],
+
+    summary:
+      "Built an interactive dashboard to analyze 400 marketing campaign records, evaluate platform and audience performance, and generate insights to support data-driven marketing decisions.",
+
+    stats: [
+      "400 campaign records analyzed",
+      "Platform and audience analysis",
+      "3-sheet Excel report export"
+    ],
+
+    problem:
+      "Marketing campaign data can be difficult to interpret when performance information is spread across multiple records. The project addresses this by providing a centralized dashboard for exploring campaign data and comparing performance across different dimensions.",
+
+    approach:
+      "Used Python and Pandas to process and analyze the campaign dataset, then developed an interactive Streamlit application. Organized the analysis into dedicated views for campaign data, platform performance, audience performance, and automated insights. Added an Excel export feature to make the analysis easier to review and share.",
+
+    findings: [
+      "Campaign data can be explored through an interactive dashboard rather than reviewing individual records manually.",
+      "Platform-level analysis helps compare campaign performance across marketing channels.",
+      "Audience-level analysis provides another perspective for evaluating campaign performance.",
+      "Automated insights and Excel exports make the analysis more accessible for business reporting."
+    ],
+
+    image: "/projects/campaign-analyzer.png",
     embed: "",
-    code: "",
-  },
-  {
-    slug: "project-two",
-    title: "Campaign data analysis",
-    type: "Analysis",
-    year: "20XX",
-    tools: ["Python", "Excel"],
-    summary: "One sentence on the dataset and the conclusion.",
-    stats: ["Real stat 1", "Real stat 2"],
-    problem: "What were you trying to find out?",
-    approach: "Method in plain words: cleaning, analysis, charts.",
-    findings: ["Finding one.", "Finding two."],
-    image: "",
-    embed: "",
-    code: "",
+    code: "https://github.com/saimonsakibshoishob-blip/marketing-campaign-performance-analyzer",
   },
 ];
 
 export const certificates = [
-  { title: "Certificate name", issuer: "Issuer", issued: "Mon 20XX", image: "", href: "" },
-];
+  { title: "Cloudly Internship Certificate", issuer: "Cloudly Infotech Ltd.", issued: "August 2026", image: "/certificates/certificate - Cloudly 6 months.png", href: "" },
