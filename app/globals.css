@@ -184,9 +184,9 @@ section {
 .hero h1 {
   max-width: 760px;
   margin: 0 0 1.7rem;
-  font-size: clamp(3.2rem, 7vw, 6rem);
-  line-height: 1.03;
-  letter-spacing: -.065em;
+  font-size: 25px;
+  line-height: 1.5;
+  letter-spacing: 0;
   font-weight: 900;
   text-transform: uppercase;
   background: linear-gradient(100deg, #fff 5%, #d8ccff 75%);
@@ -237,6 +237,8 @@ section {
   object-fit: cover;
   object-position: center top;
   border-radius: 50%;
+  border: 4px solid rgba(196, 181, 253, .85);
+  box-shadow: 0 0 45px rgba(139, 92, 246, .25);
   mix-blend-mode: normal;
 }
 
@@ -271,13 +273,22 @@ section {
 }
 
 .btn.solid {
-  background: var(--purple);
-  color: #100d18;
+  background: #5B55A8;
+  color: #12FFFB;
+  border: 1.5px solid #5B55A8;
+  box-shadow: 0 0 0 rgba(18, 255, 251, 0);
+  transition: background .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s ease;
 }
 
 .btn.solid:hover {
-  background: var(--lavender);
-  transform: translateY(-2px);
+  background: #5B55A8;
+  color: #12FFFB;
+  border-color: #12FFFB;
+  transform: translateY(-3px);
+  box-shadow:
+    0 0 8px rgba(18, 255, 251, .8),
+    0 0 18px rgba(18, 255, 251, .5),
+    0 0 32px rgba(18, 255, 251, .25);
 }
 
 .btn.outline {
@@ -722,7 +733,7 @@ footer {
   }
 
   .hero h1 {
-    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-size: 25px;
   }
 
   .analysis-grid,
@@ -766,7 +777,7 @@ footer {
   }
 
   .hero h1 {
-    font-size: clamp(2.8rem, 13vw, 4.5rem);
+    font-size: 25px;
   }
 
   .hero-visual {
@@ -812,7 +823,7 @@ footer {
 
 @media (max-width: 420px) {
   .hero h1 {
-    font-size: 2.65rem;
+    font-size: 25px;
   }
 
   .eyebrow,

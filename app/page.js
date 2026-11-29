@@ -20,8 +20,8 @@ export default function Home() {
             <p className="lead">{profile.intro}</p>
             <p className="cta">
               <a className="btn solid" href="#projects">View my work</a>
-              <a className="btn" href="#contact">Contact me</a>
-              <a className="btn" href={profile.resume}>Resume</a>
+              <a className="btn solid" href="#contact">Contact me</a>
+              <a className="btn solid" href={profile.resume}>Resume</a>
             </p>
           </div>
           {profile.portrait ? <img className="portrait" src={profile.portrait} alt={`Portrait of ${profile.name}`} /> : <div className="portrait ph" aria-hidden="true" />}
@@ -122,8 +122,8 @@ export default function Home() {
           <p className="lead">Open to marketing and management trainee opportunities. If you have a role where data drives decisions, I'd like to hear about it.</p>
           <p className="cta">
             <a className="btn solid" href={`mailto:${profile.email}`}>Email me</a>
-            <a className="btn" href={profile.linkedin}>LinkedIn</a>
-            {profile.github && <a className="btn" href={profile.github}>GitHub</a>}
+            <a className="btn solid" href={profile.linkedin}>LinkedIn</a>
+            {profile.github && <a className="btn solid" href={profile.github}>GitHub</a>}
           </p>
         </section>
       </main>

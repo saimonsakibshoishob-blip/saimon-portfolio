@@ -1,23 +1,28 @@
-// Edit this file to change the whole site. Items marked REPLACE are placeholders.
+
+// Edit this file to change the whole site.
 export const profile = {
   name: "Saimon Sakib ",
-  role: "MIS Graduate",          // REPLACE with your preferred title
+  role: "Data-Driven Marketing & Sales Professional",
   location: "Dhaka, Bangladesh",
-  intro: "I turn marketing and business data into dashboards and clear recommendations that help a team make a decision.", // REPLACE
-  portrait: "",                                          // e.g. "/profile.png" (put file in /public)
+  intro: "I turn marketing and business data into dashboards and clear recommendations that help a team make a decision.",
+  portrait: "/images/profile.jpg",
   email: "saimonsakibshoishob@gmail.com",
-  linkedin: "https://www.linkedin.com/in/saimon-sakib-b397a0449/",   // REPLACE
-  github: "https://github.com/saimonsakibshoishob-blip",              // REPLACE or set to ""
-  resume: "/resume.pdf",                                 // put your PDF in /public
+  linkedin: "https://www.linkedin.com/in/saimon-sakib-b397a0449/",
+  github: "https://github.com/saimonsakibshoishob-blip",
+  resume: "/resume.pdf",
 };
 
 export const education = [
-  { period: "2022 to 2026", degree: "Bachelor of Business Administration, Management Information Systems (MIS)", school: "University of Dhaka" },
+  {
+    period: "2022 to 2026",
+    degree: "Bachelor of Business Administration, Management Information Systems (MIS)",
+    school: "University of Dhaka"
+  },
 ];
 
 export const philosophy = {
-  text: " I start by understanding the business problem and identifying what needs to be achieved. Then, I choose the right tools and approach to analyze information, solve the problem, and deliver practical, data-driven outcomes.  ", // REPLACE
-  quote: "Start with the question, choose the right tool, and let the insights drive the decision.",                                                                    // REPLACE
+  text: " I start by understanding the business problem and identifying what needs to be achieved. Then, I choose the right tools and approach to analyze information, solve the problem, and deliver practical, data-driven outcomes. ",
+  quote: "Start with the question, choose the right tool, and let the insights drive the decision.",
 };
 
 export const toolkit = [
@@ -25,7 +30,6 @@ export const toolkit = [
   { group: "Data", items: ["Python", "Microsoft Office 365", "Google Suite"] },
   { group: "Languages", items: ["English", "Bengali"] },
 ];
-
 
 export const experience = [
   {
@@ -51,17 +55,21 @@ export const experience = [
   }
 ];
 
-
-// Short cards for the "Analysis Work" grid.
 export const analysis = [
-  { tag: "Marketing", title: "Campaign performance analysis", analysed: "Developed a Python-based interactive dashboard to analyze 400 campaign records, compare platform and audience performance, and generate automated marketing insights. Enabled data exploration and Excel report exports for performance evaluation.", skills: ["Excel", "Python"] },
-  { tag: "Social Media", title: "Engagement reporting", analysed: "Monitored LinkedIn and Facebook content performance using Sprout Social, reviewed engagement trends, and identified content patterns to inform social media scheduling and organic reach strategies", skills: ["Sprout Social", "Google Sheets"] },
+  {
+    tag: "Marketing",
+    title: "Campaign performance analysis",
+    analysed: "Developed a Python-based interactive dashboard to analyze 400 campaign records, compare platform and audience performance, and generate automated marketing insights. Enabled data exploration and Excel report exports for performance evaluation.",
+    skills: ["Excel", "Python"]
+  },
+  {
+    tag: "Social Media",
+    title: "Engagement reporting",
+    analysed: "Monitored LinkedIn and Facebook content performance using Sprout Social, reviewed engagement trends, and identified content patterns to inform social media scheduling and organic reach strategies",
+    skills: ["Sprout Social", "Google Sheets"]
+  },
 ];
 
-// Featured projects. Each gets its own page at /work/<slug>.
-// image: "/projects/file.png" in /public/projects. embed: public Looker Studio / Power BI / Tableau link.
-
-// Featured projects. Each gets its own page at /work/<slug>.
 export const projects = [
   {
     slug: "marketing-campaign-analyzer",
@@ -69,29 +77,20 @@ export const projects = [
     type: "Marketing Analytics Dashboard",
     year: "2026",
     tools: ["Python", "Streamlit", "Pandas", "Excel"],
-
-    summary:
-      "Built an interactive dashboard to analyze 400 marketing campaign records, evaluate platform and audience performance, and generate insights to support data-driven marketing decisions.",
-
+    summary: "Built an interactive dashboard to analyze 400 marketing campaign records, evaluate platform and audience performance, and generate insights to support data-driven marketing decisions.",
     stats: [
       "400 campaign records analyzed",
       "Platform and audience analysis",
       "3-sheet Excel report export"
     ],
-
-    problem:
-      "Marketing campaign data can be difficult to interpret when performance information is spread across multiple records. The project addresses this by providing a centralized dashboard for exploring campaign data and comparing performance across different dimensions.",
-
-    approach:
-      "Used Python and Pandas to process and analyze the campaign dataset, then developed an interactive Streamlit application. Organized the analysis into dedicated views for campaign data, platform performance, audience performance, and automated insights. Added an Excel export feature to make the analysis easier to review and share.",
-
+    problem: "Marketing campaign data can be difficult to interpret when performance information is spread across multiple records. The project addresses this by providing a centralized dashboard for exploring campaign data and comparing performance across different dimensions.",
+    approach: "Used Python and Pandas to process and analyze the campaign dataset, then developed an interactive Streamlit application. Organized the analysis into dedicated views for campaign data, platform performance, audience performance, and automated insights. Added an Excel export feature to make the analysis easier to review and share.",
     findings: [
       "Campaign data can be explored through an interactive dashboard rather than reviewing individual records manually.",
       "Platform-level analysis helps compare campaign performance across marketing channels.",
       "Audience-level analysis provides another perspective for evaluating campaign performance.",
       "Automated insights and Excel exports make the analysis more accessible for business reporting."
     ],
-
     image: "/projects/campaign-analyzer.png",
     embed: "",
     code: "https://github.com/saimonsakibshoishob-blip/marketing-campaign-performance-analyzer",
