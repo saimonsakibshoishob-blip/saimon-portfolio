@@ -50,7 +50,7 @@ export const experience = [
     note: "- Organized and coordinated career development seminars covering CV writing, interview preparation, and job readiness.\n- Designed attendee certificates, printed promotional posters, and handled event logistics.\n- Identified on-campus employment opportunities for students.\n- Prepared a report recommending product ranges and offerings for a proposed campus souvenir shop."
   }
 ];
-<p className="whitespace-pre-line">{item.note}</p>
+
 
 // Short cards for the "Analysis Work" grid.
 export const analysis = [
