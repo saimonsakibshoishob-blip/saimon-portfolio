@@ -1,3 +1,4 @@
+
 import { profile, education, philosophy, toolkit, experience, analysis, projects, certificates } from "../data";
 
 const links = [["About","about"],["Analysis Work","analysis-work"],["Projects","projects"],["Certificates","certificates"],["Contact","contact"]];
@@ -30,31 +31,41 @@ export default function Home() {
           <h2>About me</h2>
           <h3>Education</h3>
           {education.map((e, i) => (
-            <p key={i} className="item"><span className="muted">{e.period}</span><br /><strong>{e.degree}</strong><br />{e.school}</p>
+            <p key={i} className="item">
+              <span className="muted">{e.period}</span><br />
+              <strong>{e.degree}</strong><br />
+              {e.school}
+            </p>
           ))}
+
           <h3>How I think</h3>
           <p className="lead">{philosophy.text}</p>
           <blockquote>{philosophy.quote}</blockquote>
+
           <h3>How I work</h3>
           <div className="grid3">
             {toolkit.map((t) => (
-              <div key={t.group} className="card"><h4>{t.group}</h4><ul>{t.items.map((x) => <li key={x}>{x}</li>)}</ul></div>
+              <div key={t.group} className="card">
+                <h4>{t.group}</h4>
+                <ul>{t.items.map((x) => <li key={x}>{x}</li>)}</ul>
+              </div>
             ))}
           </div>
+
           <h3>Work experience</h3>
-         <ol className="timeline">
-  {experience.map((e, i) => (
-    <li key={i}>
-      <h4>{e.role}</h4>
-      <p className="muted">{e.org}, {e.period}, {e.meta}</p>
-      <ul className="list-disc pl-5">
-        {e.note.split("\n").map((point, index) => (
-          <li key={index}>{point.replace(/^- /, "")}</li>
-        ))}
-      </ul>
-    </li>
-  ))}
-</ol>
+          <ol className="timeline">
+            {experience.map((e, i) => (
+              <li key={i}>
+                <h4>{e.role}</h4>
+                <p className="experience-org">{e.org} | {e.period}</p>
+                <ul className="experience-details">
+                  {e.note.split("\n").map((point, index) => (
+                    <li key={index}>{point}</li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ol>
         </section>
 
         <section id="analysis-work">
