@@ -18,6 +18,55 @@ const links = [
   ["Contact", "contact"]
 ];
 
+function AnalysisIcon({ tag }) {
+  const category = String(tag || "").toLowerCase();
+
+  let graphic;
+
+  if (category.includes("business")) {
+    graphic = (
+      <>
+        <rect x="3" y="7" width="18" height="14" rx="2" />
+        <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2" />
+      </>
+    );
+  } else if (
+    category.includes("preparation") ||
+    category.includes("data") ||
+    category.includes("clean")
+  ) {
+    graphic = (
+      <>
+        <ellipse cx="12" cy="5" rx="8" ry="3" />
+        <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />
+      </>
+    );
+  } else {
+    graphic = (
+      <>
+        <path d="M4 20V4M4 20h17M8 16v-4M13 16V7M18 16v-7" />
+      </>
+    );
+  }
+
+  return (
+    <span className="analysis-icon" aria-hidden="true">
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        {graphic}
+      </svg>
+    </span>
+  );
+}
+
 export default function Home() {
   return (
     <>
@@ -101,19 +150,33 @@ export default function Home() {
           </ol>
         </section>
 
-        <section id="analysis-work">
-          <h2>Analysis work</h2>
-          <p className="muted">Business problems I've broken down with data</p>
+        <section id="analysis-work" className="alternate-section">
+          <div className="section-heading">
+            <h2>Analysis Work</h2>
+            <p className="section-description">
+              Business problems I've broken down with data
+            </p>
+          </div>
 
-          <div className="grid2">
+          <div className="analysis-grid">
             {analysis.map((a, i) => (
-              <article key={i} className="card">
-                <p className="muted">{a.tag}</p>
-                <h4>{a.title}</h4>
-                <p>{a.analysed}</p>
-                <p className="chips">
-                  {a.skills.map((s) => <span key={s}>{s}</span>)}
+              <article key={i} className="card analysis-card">
+                <div className="analysis-category">
+                  <AnalysisIcon tag={a.tag} />
+                  <span>{a.tag}</span>
+                </div>
+
+                <h3>{a.title}</h3>
+
+                <p className="analysis-description">
+                  <strong>Analysed:</strong> {a.analysed}
                 </p>
+
+                <div className="chips">
+                  {a.skills.map((s) => (
+                    <span key={s}>{s}</span>
+                  ))}
+                </div>
               </article>
             ))}
           </div>
@@ -169,7 +232,6 @@ export default function Home() {
                       <span className="certificate-check">✓</span>
                       COMPLETED
                     </span>
-
                     <img
                       className="certificate-thumb"
                       src={c.image}
@@ -179,12 +241,8 @@ export default function Home() {
                 )}
 
                 <h4>{c.title}</h4>
-
                 <p className="certificate-issuer">{c.issuer}</p>
-
-                <p className="certificate-date">
-                  Issued: {c.issued}
-                </p>
+                <p className="certificate-date">Issued: {c.issued}</p>
 
                 {c.description && (
                   <p className="certificate-description">
