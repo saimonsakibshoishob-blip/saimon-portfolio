@@ -99,10 +99,11 @@ export const projects = [
 
 export const certificates = [
   {
-    title: "Cloudly Internship Certificate",
-    issuer: "Cloudly Infotech Ltd.",
-    issued: "August 2026",
-    image: "/certificates/certificate - cloudly 6 months.png",
+    title: "Project-Based Excel",
+    issuer: "Grameenphone Academy",
+    issued: "May 2026",
+    image: "/certificates/project-based-excel-gp.jpg",
     href: "",
+    description: "Completed a practical, project-based Excel programme covering data cleaning and formatting, Excel formulas and functions, PivotTables, data analysis, and charts and dashboards. Applied these skills through a hands-on project using a dataset to organize, analyse, and present data effectively."
   },
 ];
