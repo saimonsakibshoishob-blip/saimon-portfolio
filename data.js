@@ -82,6 +82,7 @@ export const analysis = [
 },
 ];
 
+
 export const projects = [
   {
     slug: "marketing-campaign-analyzer",
@@ -106,6 +107,29 @@ export const projects = [
     image: "/projects/campaign-analyzer.png",
     embed: "",
     code: "https://github.com/saimonsakibshoishob-blip/marketing-campaign-performance-analyzer",
+  },
+  {
+    slug: "cafe-sales-dashboard",
+    title: "Cafe Sales Performance Dashboard",
+    type: "Sales Analytics Dashboard",
+    year: "2026",
+    tools: ["Microsoft Excel", "Google Looker Studio"],
+    summary: "Developed an interactive sales dashboard using a simulated cafe transaction dataset to monitor sales performance, evaluate product and category contributions, and explore monthly and location-based sales trends.",
+    stats: [
+      "962 transaction records across 2023–2024",
+      "441 orders analyzed for 2024",
+      "Sales analysis across products, categories and locations"
+    ],
+    problem: "Sales transaction data can be difficult to interpret without a consolidated view of business performance. This project addresses that challenge through an interactive dashboard that organizes key sales indicators and provides multiple perspectives on sales performance.",
+    approach: "Used a simulated Excel transaction dataset as the data source and developed an interactive Looker Studio dashboard. Presented key performance indicators including total sales, orders, units sold, average order value and average order size. Added filters for date, product, category and state, alongside visualizations for product performance, category contribution, location-based sales and monthly trends.",
+    findings: [
+      "Tea contributed 52.6% of sales by category in the selected 2024 dashboard view.",
+      "Mystic Oolong recorded the highest displayed product sales among the products shown.",
+      "Texas recorded the highest displayed sales by location among the locations shown.",
+      "Monthly sales trends showed variations in the contributions of tea and coffee throughout 2024."
+    ],
+    image: "/images/cafe-sales-dashboard.png",
+embed: "https://datastudio.google.com/embed/reporting/fe0aa4de-55f7-4f75-953a-31e1895598ca/page/gQmOE",    code: "",
   },
 ];
 
