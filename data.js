@@ -68,6 +68,18 @@ export const analysis = [
     analysed: "Monitored LinkedIn and Facebook content performance using Sprout Social, reviewed engagement trends, and identified content patterns to inform social media scheduling and organic reach strategies",
     skills: ["Sprout Social", "Google Sheets"]
   },
+  {
+  tag: "MIS & MANAGEMENT REPORTING",
+  title: "Sales & Collection Reporting Analysis",
+  analysed: "A simulated sales dataset to organize daily, weekly and monthly sales, track collection performance, compare factory prices, and prepare management-ready reports.",
+  skills: [
+    "Sales Reporting",
+    "Collection Tracking",
+    "Price Monitoring",
+    "Power BI",
+    "Data Accuracy"
+  ]
+},
 ];
 
 export const projects = [
